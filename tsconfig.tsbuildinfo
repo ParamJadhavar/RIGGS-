@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/agentconsole.tsx","./src/components/audiowaveform.tsx","./src/components/buyerspecs.tsx","./src/components/navbar.tsx","./src/components/roicalculator.tsx","./src/components/valuehero.tsx","./src/utils/soundcue.ts"],"version":"5.8.3"}
